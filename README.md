@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/sgruendel/alexa-radio-paradise/actions/workflows/node.js.yaml/badge.svg?branch=master)](https://github.com/sgruendel/alexa-radio-paradise/actions/workflows/node.js.yaml)
 [![Depfu](https://badges.depfu.com/badges/4a4ae5d0e32d99990d8cf388694844d8/count.svg)](https://depfu.com/github/sgruendel/alexa-radio-paradise?project_id=33431)
-[![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)](mise.toml)
+[![Node.js 26](https://img.shields.io/badge/Node.js-26-339933?logo=nodedotjs&logoColor=white)](mise.toml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 Alexa Skill for querying the playlist from [Radio Paradise](https://radioparadise.com/).

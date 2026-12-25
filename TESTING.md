@@ -1,6 +1,6 @@
 # Testing Paradise Playlist
 
-Run `mise install` from the repository root to install Node 24, matching the Lambda runtime in `ask-resources.json`.
+Run `mise install` from the repository root to install Node 26, matching the Lambda runtime in `ask-resources.json`.
 Run the commands below from `lambda/` after `npm ci`.
 
 | Command | Scope | External access |
@@ -20,7 +20,7 @@ expectations.
 `npm test` includes unexecuted runtime files in coverage and enforces at least 90% line, statement, and function
 coverage and 85% branch coverage. Reports are written to `lambda/coverage/`.
 
-GitHub Actions runs lint and the offline suite on Node 24. The API contract workflow runs separately, weekly or on
+GitHub Actions runs lint and the offline suite on Node 26. The API contract workflow runs separately, weekly or on
 demand, so an upstream outage does not fail ordinary pull request checks.
 
 ## Before release: device checks
